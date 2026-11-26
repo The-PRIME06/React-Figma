@@ -1,0 +1,174 @@
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.login-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafbfc;
+  padding: 60px 0;
+}
+
+.login-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 480px;
+  background-color: #ffffff;
+  border: 1px solid rgba(2, 18, 6, 0.08);
+  border-radius: 16px;
+  padding: 48px 40px;
+  box-shadow: 0 20px 50px rgba(2, 18, 6, 0.05);
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #021206;
+  margin-bottom: 10px;
+}
+
+.login-subtitle {
+  font-size: 15px;
+  color: #5b655e;
+}
+
+/* Forma elementlari */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #021206;
+}
+
+.password-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.forgot-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: #f44545;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.forgot-link:hover {
+  opacity: 0.8;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  color: #021206;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(2, 18, 6, 0.12);
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.form-group input::placeholder {
+  color: #9ba39d;
+}
+
+.form-group input:focus {
+  border-color: #f44545;
+  box-shadow: 0 0 0 4px rgba(244, 69, 69, 0.1);
+}
+
+/* Remember Me Checkbox */
+.form-remember {
+  display: flex;
+  align-items: center;
+  margin-top: -4px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #4e5951;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkbox-container input {
+  accent-color: #f44545;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+/* Tugma */
+.login-btn {
+  width: 100%;
+  margin-top: 6px;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* Footer / Sign up link */
+.login-footer {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 15px;
+  color: #5b655e;
+}
+
+.signup-link {
+  font-weight: 600;
+  color: #f44545;
+  text-decoration: none;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .login-card {
+    padding: 32px 20px;
+    border: none;
+    box-shadow: none;
+    background-color: transparent;
+  }
+  
+  .login-page {
+    background-color: #ffffff;
+  }
+}

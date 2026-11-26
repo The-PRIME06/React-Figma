@@ -1,0 +1,275 @@
+/* Container - 1320px */
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Global / Section Spacing */
+.feature-page {
+  width: 100%;
+  background-color: #ffffff;
+  color: #021206;
+  overflow-x: hidden;
+}
+
+.feature-section {
+  padding: 80px 0;
+}
+
+/* Flex Row Layout */
+.feature-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* Matn qismi */
+.feature-text-box {
+  flex: 1;
+  max-width: 510px;
+}
+
+.feature-heading {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #021206;
+  margin-bottom: 22px;
+}
+
+.feature-desc {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: #4e5951;
+  margin-bottom: 18px;
+}
+
+.feature-desc strong {
+  font-weight: 600;
+  color: #021206;
+}
+
+/* ================= 1-SEKSIYA: 4 TA CARD ================= */
+.solution-cards-grid {
+  flex: 1;
+  max-width: 580px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+.solution-card {
+  background: #ffffff;
+  border: 1px solid rgba(2, 18, 6, 0.08);
+  border-radius: 12px;
+  padding: 34px 28px;
+  transition: all 0.3s ease;
+}
+
+.solution-card.active-card,
+.solution-card:hover {
+  border-color: transparent;
+  box-shadow: 0 20px 50px rgba(2, 18, 6, 0.07);
+}
+
+.solution-icon-box {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+/* Card ranglari va soyalari */
+.card-red .solution-icon-box {
+  background: linear-gradient(135deg, #ff7a72 0%, #f44545 100%);
+  box-shadow: 0 12px 24px rgba(244, 69, 69, 0.28);
+}
+
+.card-green .solution-icon-box {
+  background: linear-gradient(135deg, #62f4b8 0%, #28d994 100%);
+  box-shadow: 0 12px 24px rgba(40, 217, 148, 0.28);
+}
+
+.card-yellow .solution-icon-box {
+  background: linear-gradient(135deg, #ffe066 0%, #f5b915 100%);
+  box-shadow: 0 12px 24px rgba(245, 185, 21, 0.28);
+}
+
+.card-pink .solution-icon-box {
+  background: linear-gradient(135deg, #ff75f5 0%, #e032d4 100%);
+  box-shadow: 0 12px 24px rgba(224, 50, 212, 0.28);
+}
+
+.solution-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #021206;
+  margin-bottom: 12px;
+}
+
+.solution-card-desc {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #5b655e;
+}
+
+/* Tugmalar */
+.solution-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 28px;
+}
+
+.btn-dark {
+  background-color: #282323;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 15px 34px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-dark:hover {
+  background-color: #110f0f;
+  transform: translateY(-2px);
+}
+
+.link-ask {
+  font-size: 16px;
+  font-weight: 500;
+  color: #f44545;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.link-ask:hover {
+  opacity: 0.8;
+}
+
+/* ================= 2-SEKSIYA: CHECKLIST ================= */
+.analysis-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.analysis-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 16px;
+  color: #4e5951;
+}
+
+.check-badge {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  background-color: #46e0a5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= RASMLAR BLOKI ================= */
+.feature-image-box {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-img {
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+/* ================= 4-SEKSIYA: GET OUR SOFTWARE ================= */
+.software-bg-section {
+  background-color: #f4fbf8;
+  padding: 90px 0;
+}
+
+.software-actions {
+  margin-top: 28px;
+}
+
+.btn-red {
+  background-color: #f44545;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 16px 38px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(244, 69, 69, 0.25);
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-red:hover {
+  background-color: #dc3636;
+  transform: translateY(-2px);
+}
+
+.laptop-img {
+  max-width: 660px;
+}
+
+/* ================= RESPONSIVE (TABLET & MOBILE) ================= */
+@media (max-width: 992px) {
+  .feature-section {
+    padding: 60px 0;
+  }
+
+  .feature-row {
+    flex-direction: column;
+    gap: 45px;
+    text-align: left;
+  }
+
+  .feature-text-box,
+  .solution-cards-grid {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .feature-heading {
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 576px) {
+  .solution-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .feature-heading {
+    font-size: 30px;
+  }
+
+  .btn-dark,
+  .btn-red {
+    padding: 14px 28px;
+    font-size: 15px;
+  }
+}

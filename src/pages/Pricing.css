@@ -1,0 +1,362 @@
+/* Container - 1320px */
+.container {
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.pricing-section {
+  width: 100%;
+  padding: 90px 0 110px;
+  background-color: #ffffff;
+  color: #021206;
+  overflow-x: hidden;
+}
+
+/* Header qismi */
+.pricing-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 55px;
+}
+
+.pricing-title {
+  font-size: 44px;
+  font-weight: 700;
+  color: #021206;
+  margin-bottom: 18px;
+}
+
+.pricing-subtitle {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #5b655e;
+  margin-bottom: 30px;
+}
+
+/* Toggle Switch */
+.billing-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.billing-label {
+  font-size: 16px;
+  font-weight: 500;
+  color: #5b655e;
+}
+
+.billing-label.active {
+  color: #021206;
+  font-weight: 600;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 54px;
+  height: 28px;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider-round {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #46e0a5;
+  border-radius: 34px;
+  transition: 0.3s;
+}
+
+.slider-round::before {
+  position: absolute;
+  content: "";
+  height: 20px;
+  width: 20px;
+  left: 4px;
+  bottom: 4px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider-round::before {
+  transform: translateX(26px);
+}
+
+/* Save up to 40% */
+.save-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2f3a32;
+}
+
+.curved-arrow {
+  margin-top: -10px;
+}
+
+/* Range Bar ($130) */
+.pricing-range-wrapper {
+  max-width: 1080px;
+  margin: 45px auto 70px;
+  padding: 0 15px;
+}
+
+.range-track {
+  width: 100%;
+  height: 10px;
+  background-color: #f1f3f2;
+  border-radius: 10px;
+  position: relative;
+}
+
+.range-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5ef0b5 0%, #38d996 100%);
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(56, 217, 150, 0.35);
+}
+
+.range-thumb {
+  width: 22px;
+  height: 22px;
+  background-color: #38d996;
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  position: absolute;
+  right: -11px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 4px 12px rgba(56, 217, 150, 0.45);
+}
+
+.range-tooltip {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #332e2e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 7px 16px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.range-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #332e2e transparent transparent transparent;
+}
+
+/* Cards Wrapper */
+.pricing-cards-wrapper {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1120px;
+  margin: 0 auto;
+  z-index: 1;
+}
+
+/* Orqa fondagi rangli doiralar */
+.decor-circle-yellow {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffd166 0%, #f7a428 100%);
+  bottom: 70px;
+  left: -45px;
+  z-index: -1;
+  opacity: 0.85;
+  filter: blur(1px);
+}
+
+.decor-circle-green {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #6cf5be 0%, #36d695 100%);
+  top: 100px;
+  right: -55px;
+  z-index: -1;
+  opacity: 0.85;
+}
+
+/* Pricing Card */
+.pricing-card {
+  background-color: #ffffff;
+  border: 1px solid rgba(2, 18, 6, 0.08);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.pricing-card.featured,
+.pricing-card:hover {
+  border-color: transparent;
+  box-shadow: 0 25px 60px rgba(2, 18, 6, 0.08);
+}
+
+.card-top {
+  text-align: center;
+  padding: 42px 24px 34px;
+  border-bottom: 1px solid rgba(2, 18, 6, 0.06);
+}
+
+.plan-name {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #7c857e;
+  margin-bottom: 16px;
+}
+
+.plan-price {
+  font-size: 46px;
+  font-weight: 700;
+  color: #021206;
+  margin: 0;
+}
+
+/* Features List */
+.plan-features {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 28px;
+  border-bottom: 1px solid rgba(2, 18, 6, 0.06);
+  font-size: 15px;
+  color: #2f3a32;
+}
+
+.feature-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.check-icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  border-radius: 50%;
+  background-color: #46e0a5;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-status {
+  font-weight: 600;
+  color: #2f3a32;
+}
+
+/* O'chirilgan (No) bandlar */
+.feature-item.disabled {
+  color: #9ba39d;
+}
+
+.feature-item.disabled .feature-status {
+  font-weight: 400;
+  color: #9ba39d;
+}
+
+.line-through {
+  text-decoration: line-through;
+}
+
+/* Card Footer & Buttons */
+.card-footer {
+  padding: 32px 28px 38px;
+  text-align: center;
+}
+
+.btn-plan-outline {
+  width: 100%;
+  max-width: 220px;
+  padding: 14px 24px;
+  background-color: #ffffff;
+  color: #f44545;
+  border: 1.5px solid rgba(244, 69, 69, 0.25);
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.btn-plan-outline:hover {
+  background-color: #f44545;
+  color: #ffffff;
+  border-color: #f44545;
+}
+
+.btn-plan-solid {
+  width: 100%;
+  max-width: 220px;
+  padding: 15px 24px;
+  background-color: #f44545;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(244, 69, 69, 0.28);
+  transition: all 0.25s ease;
+}
+
+.btn-plan-solid:hover {
+  background-color: #dc3636;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .pricing-cards-wrapper {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+
+  .decor-circle-yellow,
+  .decor-circle-green {
+    display: none;
+  }
+
+  .pricing-title {
+    font-size: 36px;
+  }
+}

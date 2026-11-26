@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a , li {
+    list-style: none;
+    text-decoration: none;
+    color: #021206;
+}
+footer {
+    width: 1320px;
+    margin: 0 auto;
+}
+.foot-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.foot-items {
+    max-width: 244px;
+    height: 100%;
+    /* background-color: red; */
+    gap: 5px;
+}
+.foot-spn {
+    font-size: 21px;
+    color: #021206;
+
+}
