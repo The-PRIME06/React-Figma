@@ -1,5 +1,5 @@
 import React from 'react'
-import Logo2 from "../assets/Logo.svg"
+// import Logo2 from "../assets/Logo.svg"
 import "../App.css"
 import HeroImg from "../assets/laptop image.png"
 import Claints from "../assets/Our claints.png"

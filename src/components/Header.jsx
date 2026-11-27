@@ -1,5 +1,5 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+import { Link, NavLink } from 'react-router-dom'
 import Logo from "../assets/Logo (1).svg"
 import "./Header.css"
 
@@ -12,14 +12,15 @@ const Header = () => {
             
                 <div className='head-links'>
                     {/* <Link to="/">home</Link> */}
-                    <Link to="/feature">Feature</Link>
-                    <Link to="/download">Download</Link>
-                     <Link to="/pricing">Pricing</Link>
+                
+                    <NavLink className='nav-links' to="/feature">Feature</NavLink>
+                    <NavLink className='nav-links' to="/download">Download</NavLink>
+                     <NavLink className='nav-links' to="/pricing">Pricing</NavLink>
                 </div>
 
 
                 <div className='head-btns'>
-                     <Link to="/login">Login</Link>
+                     <NavLink className='nav-links' to="/login">Login</NavLink>
                     
                     <button className='head-btn2'>Sign Up</button>
                 </div>

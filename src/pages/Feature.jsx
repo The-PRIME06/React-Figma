@@ -1,6 +1,6 @@
 import React from "react";
 import "./feature.css";
-import Comp from "../assets/computer.png"
+// import Comp from "../assets/computer.png"
 import Img1 from "../assets/img1.png"
 import Img2 from "../assets/img2.png"
 
